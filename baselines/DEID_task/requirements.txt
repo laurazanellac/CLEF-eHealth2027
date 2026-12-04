@@ -1,0 +1,9 @@
+# Recreate the venv with python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+torch==2.13.0
+transformers==5.14.1
+datasets==5.0.1
+seqeval==1.2.2
+accelerate==1.14.0
+evaluate==0.4.6
+ipykernel==7.3.0
+jupyter==1.1.1
