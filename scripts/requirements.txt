@@ -1,0 +1,2 @@
+dkpro-cassis
+huggingface_hub
