@@ -1,0 +1,408 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 74,
+    "end": 78,
+    "text": "Andi"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 79,
+    "end": 85,
+    "text": "Larose"
+  },
+  {
+    "pii_type_detail": "PATIENT_BIRTHDATE",
+    "pii_type_summarized": "DATE",
+    "begin": 93,
+    "end": 103,
+    "text": "26/04/1950"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 126,
+    "end": 136,
+    "text": "10/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 140,
+    "end": 150,
+    "text": "21/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 260,
+    "end": 264,
+    "text": "2017"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 324,
+    "end": 328,
+    "text": "2022"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 344,
+    "end": 348,
+    "text": "2018"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 401,
+    "end": 405,
+    "text": "2019"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 527,
+    "end": 534,
+    "text": "09/2019"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 584,
+    "end": 615,
+    "text": "Electromécanicien à la retraite"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 618,
+    "end": 635,
+    "text": "Marié, 3 enfants."
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 699,
+    "end": 703,
+    "text": "2017"
+  },
+  {
+    "pii_type_detail": "COUNTRY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 787,
+    "end": 795,
+    "text": "Portugal"
+  },
+  {
+    "pii_type_detail": "COUNTRY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 802,
+    "end": 808,
+    "text": "France"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1108,
+    "end": 1122,
+    "text": "septembre 2018"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1453,
+    "end": 1467,
+    "text": "Septembre 2018"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1655,
+    "end": 1667,
+    "text": "Janvier 2019"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1713,
+    "end": 1723,
+    "text": "Avril 2019"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1790,
+    "end": 1799,
+    "text": "Août 2019"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1837,
+    "end": 1851,
+    "text": "Septembre 2019"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1919,
+    "end": 1931,
+    "text": "Juillet 2020"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2016,
+    "end": 2028,
+    "text": "Janvier 2021"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2108,
+    "end": 2120,
+    "text": "26 juin 2021"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2375,
+    "end": 2379,
+    "text": "2021"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2470,
+    "end": 2478,
+    "text": "07/07/24"
+  },
+  {
+    "pii_type_detail": "COUNTRY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 2511,
+    "end": 2519,
+    "text": "Portugal"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2523,
+    "end": 2542,
+    "text": "janvier à juin 2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2569,
+    "end": 2572,
+    "text": "mai"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2648,
+    "end": 2652,
+    "text": "juin"
+  },
+  {
+    "pii_type_detail": "ADDRESS_HOSPITAL",
+    "pii_type_summarized": "LOCATION",
+    "begin": 2777,
+    "end": 2793,
+    "text": "l'hôpital Dupont"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2797,
+    "end": 2804,
+    "text": "9/07/25"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3584,
+    "end": 3594,
+    "text": "10/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4499,
+    "end": 4509,
+    "text": "11/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4932,
+    "end": 4942,
+    "text": "18/07/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 5303,
+    "end": 5318,
+    "text": "Beckman Coulter"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 6465,
+    "end": 6470,
+    "text": "11/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 6485,
+    "end": 6490,
+    "text": "11/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 6743,
+    "end": 6748,
+    "text": "16/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 6840,
+    "end": 6845,
+    "text": "18/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 6925,
+    "end": 6932,
+    "text": "11/2024"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7095,
+    "end": 7100,
+    "text": "15/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7122,
+    "end": 7127,
+    "text": "15/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7281,
+    "end": 7286,
+    "text": "10/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7736,
+    "end": 7747,
+    "text": "22 au 25/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7776,
+    "end": 7787,
+    "text": "26 au 29/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7813,
+    "end": 7827,
+    "text": "du 29 au 01/08"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7856,
+    "end": 7867,
+    "text": "02 au 05/08"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7896,
+    "end": 7907,
+    "text": "06 au 09/08"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 7935,
+    "end": 7946,
+    "text": "10 au 13/08"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 8765,
+    "end": 8773,
+    "text": "30/07/25"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8848,
+    "end": 8853,
+    "text": "Lebas"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8882,
+    "end": 8888,
+    "text": "Céline"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8889,
+    "end": 8895,
+    "text": "Lehaut"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8910,
+    "end": 8916,
+    "text": "Maxime"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8917,
+    "end": 8922,
+    "text": "Lebas"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8933,
+    "end": 8939,
+    "text": "Hugues"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8940,
+    "end": 8946,
+    "text": "Gauche"
+  }
+]

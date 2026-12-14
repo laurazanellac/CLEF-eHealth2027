@@ -1,0 +1,107 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 64,
+    "end": 69,
+    "text": "Andre"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 70,
+    "end": 75,
+    "text": "Femia"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 143,
+    "end": 151,
+    "text": "24/08/25"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 155,
+    "end": 163,
+    "text": "08/09/25"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 283,
+    "end": 289,
+    "text": "Albert"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 290,
+    "end": 297,
+    "text": "Rezzoug"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 672,
+    "end": 678,
+    "text": "épouse"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 688,
+    "end": 694,
+    "text": "maison"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2429,
+    "end": 2437,
+    "text": "25/08/25"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2448,
+    "end": 2455,
+    "text": "REZZOUG"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2944,
+    "end": 2952,
+    "text": "29/08/25"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 6294,
+    "end": 6304,
+    "text": "08/09/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 6401,
+    "end": 6408,
+    "text": "Rezzoug"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8010,
+    "end": 8016,
+    "text": "Albert"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 8017,
+    "end": 8024,
+    "text": "Rezzoug"
+  }
+]

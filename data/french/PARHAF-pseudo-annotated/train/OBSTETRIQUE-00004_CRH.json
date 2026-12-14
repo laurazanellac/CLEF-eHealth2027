@@ -1,0 +1,135 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 74,
+    "text": "Elisabeth"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 75,
+    "end": 80,
+    "text": "Sebot"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 141,
+    "end": 151,
+    "text": "05/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 155,
+    "end": 165,
+    "text": "11/04/2025"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 411,
+    "end": 432,
+    "text": "vit seule au domicile"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 441,
+    "end": 449,
+    "text": "conjoint"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 451,
+    "end": 481,
+    "text": "pas d'activité professionnelle"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 835,
+    "end": 845,
+    "text": "29/03/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 914,
+    "end": 924,
+    "text": "01/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1443,
+    "end": 1448,
+    "text": "29/03"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2352,
+    "end": 2362,
+    "text": "06/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2537,
+    "end": 2547,
+    "text": "06/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2597,
+    "end": 2607,
+    "text": "07/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2638,
+    "end": 2648,
+    "text": "08/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2734,
+    "end": 2744,
+    "text": "09/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2780,
+    "end": 2790,
+    "text": "10/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2916,
+    "end": 2926,
+    "text": "11/04/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3285,
+    "end": 3289,
+    "text": "Yves"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3290,
+    "end": 3294,
+    "text": "Khun"
+  }
+]

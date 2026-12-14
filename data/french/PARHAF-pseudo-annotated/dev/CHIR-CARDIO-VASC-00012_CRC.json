@@ -1,0 +1,58 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 56,
+    "end": 66,
+    "text": "15/07/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 109,
+    "end": 114,
+    "text": "Badre"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 115,
+    "end": 120,
+    "text": "Hamez"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 222,
+    "end": 235,
+    "text": "aide soignant"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 355,
+    "end": 359,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1161,
+    "end": 1173,
+    "text": "25 août 2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1502,
+    "end": 1510,
+    "text": "Mohammed"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1511,
+    "end": 1515,
+    "text": "Kaba"
+  }
+]

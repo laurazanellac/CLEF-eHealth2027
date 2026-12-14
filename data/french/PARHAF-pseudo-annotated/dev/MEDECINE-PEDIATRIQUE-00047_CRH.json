@@ -1,0 +1,86 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 74,
+    "end": 80,
+    "text": "Daniel"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 81,
+    "end": 87,
+    "text": "AMYSSE"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 172,
+    "end": 188,
+    "text": "17 au 18/06/2025"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 495,
+    "end": 511,
+    "text": "En classe de 6e."
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 603,
+    "end": 609,
+    "text": "Daniel"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 644,
+    "end": 649,
+    "text": "17/06"
+  },
+  {
+    "pii_type_detail": "CITY_HOSPITAL",
+    "pii_type_summarized": "LOCATION",
+    "begin": 819,
+    "end": 827,
+    "text": "Grenoble"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 860,
+    "end": 864,
+    "text": "père"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1455,
+    "end": 1460,
+    "text": "17/06"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2010,
+    "end": 2015,
+    "text": "18/06"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2825,
+    "end": 2829,
+    "text": "Jean"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2830,
+    "end": 2837,
+    "text": "Gillaux"
+  }
+]

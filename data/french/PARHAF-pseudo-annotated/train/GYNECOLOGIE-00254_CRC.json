@@ -1,0 +1,44 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 48,
+    "end": 58,
+    "text": "04/06/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 99,
+    "end": 106,
+    "text": "Suzanne"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 107,
+    "end": 114,
+    "text": "Rouille"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1126,
+    "end": 1136,
+    "text": "05/07/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1213,
+    "end": 1220,
+    "text": "Laurent"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1221,
+    "end": 1228,
+    "text": "Miqueau"
+  }
+]

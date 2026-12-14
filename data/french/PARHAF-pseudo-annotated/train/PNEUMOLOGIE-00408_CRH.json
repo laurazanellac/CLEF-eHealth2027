@@ -1,0 +1,135 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 63,
+    "end": 69,
+    "text": "Yvette"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 70,
+    "end": 78,
+    "text": "Etchelen"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 139,
+    "end": 162,
+    "text": "10 au 15 septembre 2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 343,
+    "end": 347,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 499,
+    "end": 509,
+    "text": "avril 2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 592,
+    "end": 596,
+    "text": "2013"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 610,
+    "end": 614,
+    "text": "2016"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 659,
+    "end": 680,
+    "text": "Ancienne institutrice"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 681,
+    "end": 690,
+    "text": "retraitée"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 694,
+    "end": 701,
+    "text": "enfants"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 703,
+    "end": 708,
+    "text": "veuve"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 710,
+    "end": 721,
+    "text": "mari décédé"
+  },
+  {
+    "pii_type_detail": "UNIDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 734,
+    "end": 738,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1502,
+    "end": 1513,
+    "text": "8 septembre"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 2870,
+    "end": 2874,
+    "text": "fils"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 2898,
+    "end": 2902,
+    "text": "fils"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3323,
+    "end": 3335,
+    "text": "16 septembre"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3921,
+    "end": 3926,
+    "text": "Maria"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3927,
+    "end": 3935,
+    "text": "Soulages"
+  }
+]

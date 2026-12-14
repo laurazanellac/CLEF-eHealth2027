@@ -1,0 +1,37 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 54,
+    "end": 61,
+    "text": "Aysenur"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 62,
+    "end": 71,
+    "text": "Badrousse"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 132,
+    "end": 148,
+    "text": "20 au 21/04/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1298,
+    "end": 1310,
+    "text": "Massimiliano"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1311,
+    "end": 1316,
+    "text": "Gatet"
+  }
+]

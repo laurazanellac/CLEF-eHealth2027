@@ -1,0 +1,100 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 69,
+    "text": "Jean"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 70,
+    "end": 79,
+    "text": "Latreille"
+  },
+  {
+    "pii_type_detail": "PATIENT_BIRTHDATE",
+    "pii_type_summarized": "DATE",
+    "begin": 81,
+    "end": 87,
+    "text": "79 ans"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 139,
+    "end": 147,
+    "text": "24/09/25"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 151,
+    "end": 159,
+    "text": "27/09/25"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 299,
+    "end": 303,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 383,
+    "end": 387,
+    "text": "2010"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 420,
+    "end": 425,
+    "text": "seul."
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 426,
+    "end": 435,
+    "text": "2 enfants"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 437,
+    "end": 444,
+    "text": "Cariste"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 850,
+    "end": 855,
+    "text": "22/09"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3237,
+    "end": 3240,
+    "text": "79a"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3570,
+    "end": 3575,
+    "text": "Elise"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3576,
+    "end": 3582,
+    "text": "Berger"
+  }
+]

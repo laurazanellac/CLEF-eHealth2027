@@ -1,0 +1,23 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 73,
+    "end": 81,
+    "text": "18/08/25"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 99,
+    "end": 105,
+    "text": "Gerard"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 106,
+    "end": 113,
+    "text": "Guillon"
+  }
+]

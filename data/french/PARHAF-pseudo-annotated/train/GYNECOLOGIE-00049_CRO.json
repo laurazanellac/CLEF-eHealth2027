@@ -1,0 +1,23 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 68,
+    "end": 78,
+    "text": "05/04/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1733,
+    "end": 1741,
+    "text": "Paulette"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1742,
+    "end": 1755,
+    "text": "Gimenez ubeda"
+  }
+]

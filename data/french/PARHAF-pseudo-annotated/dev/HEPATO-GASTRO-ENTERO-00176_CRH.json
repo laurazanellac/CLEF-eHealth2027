@@ -1,0 +1,240 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 72,
+    "end": 78,
+    "text": "Ilaria"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 79,
+    "end": 86,
+    "text": "Miletto"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 154,
+    "end": 164,
+    "text": "24/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 168,
+    "end": 178,
+    "text": "30/07/2025"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 441,
+    "end": 462,
+    "text": "Vit seule au domicile"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 464,
+    "end": 476,
+    "text": "pas d'enfant"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 766,
+    "end": 771,
+    "text": "10/07"
+  },
+  {
+    "pii_type_detail": "CITY_HOSPITAL",
+    "pii_type_summarized": "LOCATION",
+    "begin": 893,
+    "end": 901,
+    "text": "Villebon"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 905,
+    "end": 910,
+    "text": "13/07"
+  },
+  {
+    "pii_type_detail": "CITY_HOSPITAL",
+    "pii_type_summarized": "LOCATION",
+    "begin": 1292,
+    "end": 1302,
+    "text": "Villefranc"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1306,
+    "end": 1311,
+    "text": "16/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1598,
+    "end": 1603,
+    "text": "23/07"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1608,
+    "end": 1614,
+    "text": "Martin"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1900,
+    "end": 1906,
+    "text": "Martin"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1910,
+    "end": 1915,
+    "text": "24/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2485,
+    "end": 2490,
+    "text": "24/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2647,
+    "end": 2652,
+    "text": "24/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2688,
+    "end": 2703,
+    "text": "16 juillet 2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3521,
+    "end": 3526,
+    "text": "24/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3752,
+    "end": 3757,
+    "text": "24/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3809,
+    "end": 3814,
+    "text": "25/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4165,
+    "end": 4170,
+    "text": "26/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4194,
+    "end": 4199,
+    "text": "27/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4233,
+    "end": 4238,
+    "text": "28/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4320,
+    "end": 4325,
+    "text": "28/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4373,
+    "end": 4378,
+    "text": "29/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4436,
+    "end": 4441,
+    "text": "28/07"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4846,
+    "end": 4860,
+    "text": "31/07 au 03/08"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4880,
+    "end": 4894,
+    "text": "04/08 au 10/08"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4914,
+    "end": 4928,
+    "text": "11/08 au 18/08"
+  },
+  {
+    "pii_type_detail": "PHONE_NUMBER_HOSPITAL",
+    "pii_type_summarized": "CONTACT",
+    "begin": 5039,
+    "end": 5053,
+    "text": "01 40 00 00 00"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 5354,
+    "end": 5359,
+    "text": "18/08"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 5436,
+    "end": 5441,
+    "text": "Aleck"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 5442,
+    "end": 5445,
+    "text": "Mit"
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 74,
+    "text": "Gwenaelle"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 75,
+    "end": 81,
+    "text": "Marcis"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 142,
+    "end": 152,
+    "text": "05/01/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 156,
+    "end": 166,
+    "text": "10/01/2025"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 294,
+    "end": 298,
+    "text": "G3P2"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 380,
+    "end": 384,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 482,
+    "end": 489,
+    "text": "Féminin"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 534,
+    "end": 538,
+    "text": "2020"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 620,
+    "end": 627,
+    "text": "Féminin"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1268,
+    "end": 1278,
+    "text": "06/08/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1281,
+    "end": 1286,
+    "text": "18:19"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1291,
+    "end": 1297,
+    "text": "garçon"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 1299,
+    "end": 1303,
+    "text": "Elio"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2059,
+    "end": 2064,
+    "text": "08/01"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2591,
+    "end": 2599,
+    "text": "Cotillon"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2674,
+    "end": 2682,
+    "text": "COTILLON"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2686,
+    "end": 2691,
+    "text": "13/01"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2728,
+    "end": 2733,
+    "text": "19/01"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2734,
+    "end": 2741,
+    "text": "à 17h15"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2813,
+    "end": 2822,
+    "text": "Alexandre"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2823,
+    "end": 2832,
+    "text": "Casteigts"
+  }
+]

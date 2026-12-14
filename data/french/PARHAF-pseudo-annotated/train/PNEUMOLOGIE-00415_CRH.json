@@ -1,0 +1,72 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 74,
+    "text": "Dominique"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 75,
+    "end": 82,
+    "text": "Bertier"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 142,
+    "end": 165,
+    "text": "10 au 21 septembre 2025"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 391,
+    "end": 399,
+    "text": "Retraité"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 419,
+    "end": 426,
+    "text": "ouvrier"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 575,
+    "end": 579,
+    "text": "fils"
+  },
+  {
+    "pii_type_detail": "COUNTRY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 583,
+    "end": 593,
+    "text": "Luxembourg"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 2946,
+    "end": 2952,
+    "text": "épouse"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4084,
+    "end": 4088,
+    "text": "Jean"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4089,
+    "end": 4095,
+    "text": "Chaste"
+  }
+]

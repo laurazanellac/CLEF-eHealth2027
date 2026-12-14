@@ -1,0 +1,233 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 75,
+    "text": "Marie-luce"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 76,
+    "end": 83,
+    "text": "Brajeux"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 144,
+    "end": 153,
+    "text": "3/12/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 157,
+    "end": 166,
+    "text": "9/12/2025"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 218,
+    "end": 223,
+    "text": "G8P4,"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 336,
+    "end": 340,
+    "text": "2020"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 411,
+    "end": 415,
+    "text": "G8P4"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 433,
+    "end": 441,
+    "text": "conjoint"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 445,
+    "end": 449,
+    "text": "2011"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 530,
+    "end": 535,
+    "text": "fille"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 536,
+    "end": 543,
+    "text": "Camille"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 552,
+    "end": 556,
+    "text": "2013"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 558,
+    "end": 571,
+    "text": "même conjoint"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 673,
+    "end": 679,
+    "text": "garçon"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 680,
+    "end": 683,
+    "text": "Léo"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 691,
+    "end": 695,
+    "text": "2015"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 697,
+    "end": 710,
+    "text": "même conjoint"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 819,
+    "end": 825,
+    "text": "garçon"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 826,
+    "end": 831,
+    "text": "Louis"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 839,
+    "end": 854,
+    "text": "2ème conjoint :"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 856,
+    "end": 860,
+    "text": "2020"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 995,
+    "end": 1000,
+    "text": "fille"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 1001,
+    "end": 1010,
+    "text": "Madeleine"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1018,
+    "end": 1031,
+    "text": "3ème conjoint"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1199,
+    "end": 1209,
+    "text": "05/04/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1427,
+    "end": 1434,
+    "text": "Cartier"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1654,
+    "end": 1663,
+    "text": "3/12/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2180,
+    "end": 2186,
+    "text": "Montel"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_OTHER",
+    "pii_type_summarized": "NAME",
+    "begin": 2905,
+    "end": 2910,
+    "text": "Adèle"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2914,
+    "end": 2930,
+    "text": "4/12/2025 à 6h08"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 2932,
+    "end": 2937,
+    "text": "fille"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4698,
+    "end": 4704,
+    "text": "Claude"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4705,
+    "end": 4712,
+    "text": "Turotte"
+  }
+]
