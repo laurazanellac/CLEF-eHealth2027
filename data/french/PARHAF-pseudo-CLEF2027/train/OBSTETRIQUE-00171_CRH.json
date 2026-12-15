@@ -1,0 +1,93 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 69,
+    "text": "Haby"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 70,
+    "end": 77,
+    "text": "Lefevre"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 138,
+    "end": 148,
+    "text": "14/02/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 152,
+    "end": 162,
+    "text": "20/02/2025"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 214,
+    "end": 218,
+    "text": "G1P0"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 380,
+    "end": 384,
+    "text": "G1P0"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 567,
+    "end": 586,
+    "text": "Séparée du géniteur"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 983,
+    "end": 988,
+    "text": "fille"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 989,
+    "end": 995,
+    "text": "Djenna"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1325,
+    "end": 1329,
+    "text": "mère"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1345,
+    "end": 1375,
+    "text": "qui elle ira vivre à la sortie"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2259,
+    "end": 2265,
+    "text": "Matyss"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2266,
+    "end": 2274,
+    "text": "Bartouel"
+  }
+]

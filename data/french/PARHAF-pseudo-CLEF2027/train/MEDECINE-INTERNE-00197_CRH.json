@@ -1,0 +1,58 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 70,
+    "end": 77,
+    "text": "Arizona"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 78,
+    "end": 87,
+    "text": "Delaurier"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 156,
+    "end": 166,
+    "text": "12/09/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 318,
+    "end": 327,
+    "text": "DELAURIER"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 332,
+    "end": 337,
+    "text": "seule"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 571,
+    "end": 580,
+    "text": "DELAURIER"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3097,
+    "end": 3106,
+    "text": "Georgette"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3107,
+    "end": 3119,
+    "text": "Pathammavong"
+  }
+]

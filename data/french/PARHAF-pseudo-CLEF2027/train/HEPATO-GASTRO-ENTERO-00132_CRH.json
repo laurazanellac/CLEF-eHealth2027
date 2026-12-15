@@ -1,0 +1,100 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 72,
+    "end": 79,
+    "text": "Monique"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 80,
+    "end": 89,
+    "text": "Rivalland"
+  },
+  {
+    "pii_type_detail": "PATIENT_BIRTHDATE",
+    "pii_type_summarized": "DATE",
+    "begin": 98,
+    "end": 108,
+    "text": "20/06/1973"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 132,
+    "end": 142,
+    "text": "25/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 263,
+    "end": 267,
+    "text": "2022"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 296,
+    "end": 300,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 302,
+    "end": 306,
+    "text": "G2P2"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 435,
+    "end": 456,
+    "text": "Responsable marketing"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 458,
+    "end": 464,
+    "text": "Mariée"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 466,
+    "end": 475,
+    "text": "2 enfants"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1145,
+    "end": 1155,
+    "text": "25/07/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2052,
+    "end": 2060,
+    "text": "10/09/25"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2078,
+    "end": 2083,
+    "text": "Alain"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2084,
+    "end": 2104,
+    "text": "Ghandrizan baradaran"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 64,
+    "end": 69,
+    "text": "Robyn"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 70,
+    "end": 77,
+    "text": "Chanvin"
+  },
+  {
+    "pii_type_detail": "PATIENT_BIRTHDATE",
+    "pii_type_summarized": "DATE",
+    "begin": 79,
+    "end": 85,
+    "text": "25 ans"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 150,
+    "end": 159,
+    "text": "9 juillet"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 163,
+    "end": 173,
+    "text": "12 juillet"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 462,
+    "end": 475,
+    "text": "Vit en couple"
+  },
+  {
+    "pii_type_detail": "CITY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 493,
+    "end": 499,
+    "text": "Vannes"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 522,
+    "end": 534,
+    "text": "IDE libérale"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 660,
+    "end": 670,
+    "text": "09/01/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1125,
+    "end": 1128,
+    "text": "9/7"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2393,
+    "end": 2403,
+    "text": "12 juillet"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 2437,
+    "end": 2444,
+    "text": "Chanvin"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 2641,
+    "end": 2650,
+    "text": "une fille"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 2652,
+    "end": 2657,
+    "text": "Fleur"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2968,
+    "end": 2973,
+    "text": "Amana"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2974,
+    "end": 2979,
+    "text": "Krein"
+  }
+]

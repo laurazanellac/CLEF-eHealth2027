@@ -1,0 +1,44 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 74,
+    "end": 78,
+    "text": "Jean"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 79,
+    "end": 86,
+    "text": "Quesnel"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 155,
+    "end": 173,
+    "text": "15 au 20 septembre"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 413,
+    "end": 430,
+    "text": "chauffeur de taxi"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2586,
+    "end": 2590,
+    "text": "Jean"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2591,
+    "end": 2603,
+    "text": "Bonnecarrere"
+  }
+]

@@ -1,0 +1,57 @@
+Compte rendu de consultation d'oncologie médicale
+
+Le 05/08/2025
+
+Je vois ce jour en consultation Madame Josette Lisbonna à 2 mois d'une radiothérapie à visée antalgique et consolidatrice d'une lésion osseuse humérale droite secondaire à une néoplasie pulmonaire.
+
+Radiothérapie stéréotaxique antalgique et consolidatrice de la lésion humérale droite à la dose de 30 Gy en 5 fractions de 6 Gy. Etalement du 23/05/2025 au 02/06/2025.
+
+Rappel diagnostic :
+
+Adénocarcinome du lobe inférieur gauche, découvert en mars 2025, d'emblée métastatique au niveau osseux et cérébral (sus tentoriel), classé T4 N2 M1. PDL1 100%, ALK/ROS1 négatifs. Première ligne de traitement débutée par CEMIPLIMAB.
+
+04/07/2025
+
+Scanner Thoraco-Abdomino-Pelvien avec injection
+
+Stabilité de la maladie (-25%).
+
+Pas de nouvelle lésion décelée.
+
+30/07/2025
+
+IRM cérébrale avec injection .
+
+Régression en taille des lésions secondaires supratentorielles comparativement à l'IRM du 30 avril 2025.
+
+Pas de nouvelle lésion visualisée.
+
+Examen clinique :
+
+PS 1. État général conservé.
+
+La patiente conserve quelques douleurs au niveau de la tête humérale droite, avec une limitation d'amplitude surtout en abduction. La palpation est très peu algique.
+
+Sur le plan neurologique : disparition des vertiges isolés.
+
+En pratique :
+
+- Bonne efficacité de la radiothérapie et de l'immunothérapie.
+
+- Poursuite de la surveillance sous CEMIPLIMAB.
+
+- Je ne prévois pas de rendez vous systématique en radiothérapie, mais je reste à disposition si besoin
+
+Bien confraternellement,
+
+Dr RADIOS, oncologue radiothérapeute
+
+Diagnostics fréquemment associés à ce diagnostic :
+
+-   Tumeur maligne du lobe supérieur, bronches ou poumon [C341]
+
+-   Séance de radiothérapie [Séance radiothérapie] [Z510]
+
+-   Examen de contrôle après radiothérapie pour tumeur maligne [Z081]
+
+-   Tumeur maligne secondaire du cerveau et des méninges cérébrales [Tumeur cérébrale secondaire] [C793]

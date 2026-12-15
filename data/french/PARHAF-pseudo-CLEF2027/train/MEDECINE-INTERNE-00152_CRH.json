@@ -1,0 +1,149 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 77,
+    "end": 81,
+    "text": "Yugo"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 82,
+    "end": 89,
+    "text": "Lozac'h"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 200,
+    "end": 205,
+    "text": "28/05"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 209,
+    "end": 219,
+    "text": "04/06/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 343,
+    "end": 347,
+    "text": "2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 376,
+    "end": 380,
+    "text": "2024"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 547,
+    "end": 551,
+    "text": "2013"
+  },
+  {
+    "pii_type_detail": "PATIENT_NATIONALITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 585,
+    "end": 595,
+    "text": "géorgienne"
+  },
+  {
+    "pii_type_detail": "COUNTRY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 597,
+    "end": 606,
+    "text": "en France"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 614,
+    "end": 618,
+    "text": "2013"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 638,
+    "end": 646,
+    "text": "bâtiment"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 766,
+    "end": 785,
+    "text": "femme trois enfants"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 889,
+    "end": 902,
+    "text": "décembre 2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1266,
+    "end": 1271,
+    "text": "28/05"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3635,
+    "end": 3644,
+    "text": "août 2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3717,
+    "end": 3722,
+    "text": "04/06"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4308,
+    "end": 4314,
+    "text": "Mathon"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4315,
+    "end": 4324,
+    "text": "août 2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4436,
+    "end": 4441,
+    "text": "04/06"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4460,
+    "end": 4466,
+    "text": "Roxana"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4467,
+    "end": 4472,
+    "text": "Rubio"
+  }
+]

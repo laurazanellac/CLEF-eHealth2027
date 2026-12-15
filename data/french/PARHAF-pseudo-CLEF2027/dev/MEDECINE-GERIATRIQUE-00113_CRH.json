@@ -1,0 +1,170 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 72,
+    "end": 76,
+    "text": "Rita"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 77,
+    "end": 81,
+    "text": "Jego"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 156,
+    "end": 166,
+    "text": "05/03/2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 170,
+    "end": 180,
+    "text": "18/03/2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 560,
+    "end": 564,
+    "text": "2021"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 727,
+    "end": 731,
+    "text": "2020"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 829,
+    "end": 833,
+    "text": "2015"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 854,
+    "end": 858,
+    "text": "1980"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 925,
+    "end": 929,
+    "text": "Père"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 964,
+    "end": 972,
+    "text": "à 72 ans"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 975,
+    "end": 979,
+    "text": "Mère"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1011,
+    "end": 1019,
+    "text": "à 78 ans"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1057,
+    "end": 1062,
+    "text": "veuve"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1070,
+    "end": 1074,
+    "text": "2018"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1076,
+    "end": 1088,
+    "text": "deux enfants"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 1108,
+    "end": 1113,
+    "text": "Paris"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 1117,
+    "end": 1125,
+    "text": "Bordeaux"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1138,
+    "end": 1147,
+    "text": "vit seule"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1162,
+    "end": 1182,
+    "text": "maison individuelle,"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1236,
+    "end": 1248,
+    "text": "institutrice"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1250,
+    "end": 1259,
+    "text": "retraitée"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1716,
+    "end": 1728,
+    "text": "janvier 2023"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 6767,
+    "end": 6771,
+    "text": "Enio"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 6772,
+    "end": 6781,
+    "text": "Trocherie"
+  }
+]

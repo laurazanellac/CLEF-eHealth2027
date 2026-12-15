@@ -1,0 +1,107 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 71,
+    "text": "Claude"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 72,
+    "end": 80,
+    "text": "Brilland"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 140,
+    "end": 158,
+    "text": "10 au 24 août 2025"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 443,
+    "end": 464,
+    "text": "Vit en foyer logement"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 474,
+    "end": 480,
+    "text": "épouse"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 578,
+    "end": 582,
+    "text": "2004"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 708,
+    "end": 712,
+    "text": "fils"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 722,
+    "end": 731,
+    "text": "Dunkerque"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 734,
+    "end": 762,
+    "text": "Retraité, ancien charpentier"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 3841,
+    "end": 3849,
+    "text": "domicile"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3853,
+    "end": 3860,
+    "text": "24 août"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 4268,
+    "end": 4285,
+    "text": "Retour à domicile"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4289,
+    "end": 4296,
+    "text": "24 août"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4356,
+    "end": 4365,
+    "text": "Pierrette"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 4366,
+    "end": 4373,
+    "text": "Riondet"
+  }
+]

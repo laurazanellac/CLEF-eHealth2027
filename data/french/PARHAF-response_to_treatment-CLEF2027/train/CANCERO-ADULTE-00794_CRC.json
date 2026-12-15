@@ -1,0 +1,10 @@
+{
+  "response to treatment": {
+    "ReponseComplete": "",
+    "ReponsePartielle": "réponse partielle (-36%)",
+    "MaladieStable": "",
+    "MaladieProgressive": "",
+    "NonDetermine": "",
+    "NonApplicable": ""
+  }
+}

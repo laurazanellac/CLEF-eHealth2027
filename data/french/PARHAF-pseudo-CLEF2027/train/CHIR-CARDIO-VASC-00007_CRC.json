@@ -1,0 +1,44 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 56,
+    "end": 64,
+    "text": "07/07/25"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 107,
+    "end": 114,
+    "text": "Thierry"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 115,
+    "end": 124,
+    "text": "Djermoune"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1182,
+    "end": 1197,
+    "text": "15 juillet 2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1501,
+    "end": 1505,
+    "text": "Marc"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1506,
+    "end": 1513,
+    "text": "Grigaut"
+  }
+]

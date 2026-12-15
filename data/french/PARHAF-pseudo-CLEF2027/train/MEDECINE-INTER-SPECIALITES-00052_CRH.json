@@ -1,0 +1,142 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 139,
+    "end": 149,
+    "text": "Mauricette"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 150,
+    "end": 157,
+    "text": "Joaquin"
+  },
+  {
+    "pii_type_detail": "PATIENT_BIRTHDATE",
+    "pii_type_summarized": "DATE",
+    "begin": 159,
+    "end": 169,
+    "text": "06/05/1942"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 230,
+    "end": 240,
+    "text": "02/02/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 244,
+    "end": 254,
+    "text": "16/02/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 588,
+    "end": 592,
+    "text": "2017"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 947,
+    "end": 951,
+    "text": "1965"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 955,
+    "end": 959,
+    "text": "1967"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 1017,
+    "end": 1021,
+    "text": "mari"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 1412,
+    "end": 1419,
+    "text": "JOAQUIN"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1484,
+    "end": 1494,
+    "text": "01/02/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 2794,
+    "end": 2801,
+    "text": "JOAQUIN"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 3739,
+    "end": 3746,
+    "text": "Joaquin"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4205,
+    "end": 4215,
+    "text": "25/03/2025"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 4258,
+    "end": 4265,
+    "text": "JOAQUIN"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 4427,
+    "end": 4434,
+    "text": "JOAQUIN"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 4684,
+    "end": 4691,
+    "text": "JOAQUIN"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 4718,
+    "end": 4728,
+    "text": "16/02/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 5796,
+    "end": 5803,
+    "text": "Ginette"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 5804,
+    "end": 5813,
+    "text": "Delaporte"
+  }
+]

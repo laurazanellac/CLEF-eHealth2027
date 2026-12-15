@@ -1,0 +1,10 @@
+{
+  "response to treatment": {
+    "ReponseComplete": "rémission clinique ou radiologique",
+    "ReponsePartielle": "",
+    "MaladieStable": "",
+    "MaladieProgressive": "",
+    "NonDetermine": "",
+    "NonApplicable": ""
+  }
+}

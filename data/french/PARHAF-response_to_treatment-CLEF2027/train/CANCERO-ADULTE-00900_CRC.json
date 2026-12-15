@@ -1,0 +1,10 @@
+{
+  "response to treatment": {
+    "ReponseComplete": "",
+    "ReponsePartielle": "",
+    "MaladieStable": "",
+    "MaladieProgressive": "Mais progression hépatique avec apparition d'une lésion unique",
+    "NonDetermine": "",
+    "NonApplicable": ""
+  }
+}

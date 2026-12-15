@@ -1,0 +1,86 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 65,
+    "end": 74,
+    "text": "Veronique"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 75,
+    "end": 83,
+    "text": "Fougeres"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 147,
+    "end": 159,
+    "text": "20 septembre"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 311,
+    "end": 315,
+    "text": "2022"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 406,
+    "end": 410,
+    "text": "2020"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 577,
+    "end": 593,
+    "text": "époux. 2 enfants"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 636,
+    "end": 656,
+    "text": "secrétaire-comptable"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 900,
+    "end": 904,
+    "text": "2020"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1394,
+    "end": 1398,
+    "text": "2022"
+  },
+  {
+    "pii_type_detail": "ADDRESS_HOSPITAL",
+    "pii_type_summarized": "LOCATION",
+    "begin": 1443,
+    "end": 1467,
+    "text": "Centre Marie Lannelongue"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3519,
+    "end": 3529,
+    "text": "Jacqueline"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3530,
+    "end": 3536,
+    "text": "Diagne"
+  }
+]

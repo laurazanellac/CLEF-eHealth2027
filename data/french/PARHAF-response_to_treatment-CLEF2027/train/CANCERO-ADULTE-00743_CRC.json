@@ -1,0 +1,10 @@
+{
+  "response to treatment": {
+    "ReponseComplete": "pas de signe de récidive de la maladie",
+    "ReponsePartielle": "",
+    "MaladieStable": "",
+    "MaladieProgressive": "",
+    "NonDetermine": "",
+    "NonApplicable": ""
+  }
+}

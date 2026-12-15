@@ -1,0 +1,58 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 48,
+    "end": 59,
+    "text": "2 mars 2023"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 111,
+    "end": 118,
+    "text": "Maelyne"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 119,
+    "end": 139,
+    "text": "De Vitry d'Avaucourt"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 363,
+    "end": 368,
+    "text": "fille"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 372,
+    "end": 376,
+    "text": "2022"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 695,
+    "end": 715,
+    "text": "De Vitry d'Avaucourt"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1057,
+    "end": 1062,
+    "text": "Herve"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1063,
+    "end": 1069,
+    "text": "Rusafa"
+  }
+]

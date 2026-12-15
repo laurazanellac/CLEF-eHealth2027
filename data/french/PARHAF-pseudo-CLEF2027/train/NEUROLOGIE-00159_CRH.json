@@ -1,0 +1,114 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 66,
+    "end": 70,
+    "text": "Rene"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 71,
+    "end": 80,
+    "text": "Supernant"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 139,
+    "end": 158,
+    "text": "06/04 au 12/04/2025"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 269,
+    "end": 278,
+    "text": "Garagiste"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 289,
+    "end": 294,
+    "text": "Marié"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 304,
+    "end": 313,
+    "text": "3 enfants"
+  },
+  {
+    "pii_type_detail": "CITY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 348,
+    "end": 359,
+    "text": "Saint Denis"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 530,
+    "end": 540,
+    "text": "05/04/2025"
+  },
+  {
+    "pii_type_detail": "CITY_HOSPITAL",
+    "pii_type_summarized": "LOCATION",
+    "begin": 975,
+    "end": 982,
+    "text": "Bobigny"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 986,
+    "end": 991,
+    "text": "06/04"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2009,
+    "end": 2014,
+    "text": "07/04"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2199,
+    "end": 2209,
+    "text": "08/04/2025"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2404,
+    "end": 2409,
+    "text": "09/06"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 3292,
+    "end": 3302,
+    "text": "12/04/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3889,
+    "end": 3895,
+    "text": "Annick"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 3896,
+    "end": 3907,
+    "text": "Kaczmarczyk"
+  }
+]

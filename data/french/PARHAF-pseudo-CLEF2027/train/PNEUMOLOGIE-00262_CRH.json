@@ -1,0 +1,100 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 67,
+    "end": 72,
+    "text": "Louis"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 73,
+    "end": 80,
+    "text": "Moudjeb"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 143,
+    "end": 153,
+    "text": "14/10/2025"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 676,
+    "end": 682,
+    "text": "couple"
+  },
+  {
+    "pii_type_detail": "CITY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 696,
+    "end": 702,
+    "text": "Bohars"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 706,
+    "end": 715,
+    "text": "4 enfants"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 717,
+    "end": 723,
+    "text": "Nantes"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 725,
+    "end": 730,
+    "text": "Paris"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 732,
+    "end": 736,
+    "text": "Lyon"
+  },
+  {
+    "pii_type_detail": "CITY_OTHER",
+    "pii_type_summarized": "LOCATION",
+    "begin": 740,
+    "end": 748,
+    "text": "Toulouse"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 869,
+    "end": 899,
+    "text": "Était ingénieur à NAVAL Groupe"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1085,
+    "end": 1095,
+    "text": "26/09/2025"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2853,
+    "end": 2860,
+    "text": "Marjory"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2861,
+    "end": 2866,
+    "text": "Marie"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 73,
+    "end": 81,
+    "text": "01/10/25"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 100,
+    "end": 104,
+    "text": "Rene"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 105,
+    "end": 111,
+    "text": "Clipet"
+  }
+]

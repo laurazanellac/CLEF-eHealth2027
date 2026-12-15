@@ -1,0 +1,10 @@
+{
+  "response to treatment": {
+    "ReponseComplete": "",
+    "ReponsePartielle": "",
+    "MaladieStable": "",
+    "MaladieProgressive": "progression hépatique, péritonéale.",
+    "NonDetermine": "",
+    "NonApplicable": ""
+  }
+}

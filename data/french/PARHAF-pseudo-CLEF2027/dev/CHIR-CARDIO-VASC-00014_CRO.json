@@ -1,0 +1,16 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 95,
+    "end": 100,
+    "text": "Aisha"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 101,
+    "end": 109,
+    "text": "Maveraud"
+  }
+]

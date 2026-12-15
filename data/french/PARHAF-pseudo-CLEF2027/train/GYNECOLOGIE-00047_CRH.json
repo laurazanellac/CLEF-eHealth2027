@@ -1,0 +1,100 @@
+[
+  {
+    "pii_type_detail": "FIRST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 54,
+    "end": 60,
+    "text": "Daphne"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_PATIENT",
+    "pii_type_summarized": "NAME",
+    "begin": 61,
+    "end": 67,
+    "text": "Djedje"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 128,
+    "end": 138,
+    "text": "14/03/2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 142,
+    "end": 152,
+    "text": "17/03/2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 610,
+    "end": 614,
+    "text": "1981"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 675,
+    "end": 684,
+    "text": "4 enfants"
+  },
+  {
+    "pii_type_detail": "CITY_PATIENT",
+    "pii_type_summarized": "LOCATION",
+    "begin": 896,
+    "end": 901,
+    "text": "Lille"
+  },
+  {
+    "pii_type_detail": "FAMILY_STATUS",
+    "pii_type_summarized": "PROFILE",
+    "begin": 911,
+    "end": 915,
+    "text": "mari"
+  },
+  {
+    "pii_type_detail": "PATIENT_SOCIAL_IDENTITY",
+    "pii_type_summarized": "PROFILE",
+    "begin": 927,
+    "end": 951,
+    "text": "ancienne femme de ménage"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 1860,
+    "end": 1866,
+    "text": "CALLAN"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 1870,
+    "end": 1880,
+    "text": "03/05/2023"
+  },
+  {
+    "pii_type_detail": "IDENTIFYING_DATE",
+    "pii_type_summarized": "DATE",
+    "begin": 2149,
+    "end": 2159,
+    "text": "03/05/2023"
+  },
+  {
+    "pii_type_detail": "FIRST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2177,
+    "end": 2182,
+    "text": "Maite"
+  },
+  {
+    "pii_type_detail": "LAST_NAME_CARER",
+    "pii_type_summarized": "NAME",
+    "begin": 2183,
+    "end": 2189,
+    "text": "Callan"
+  }
+]
