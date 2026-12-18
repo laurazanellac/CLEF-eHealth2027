@@ -1,0 +1,5 @@
+# Recreate the venv with python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+# Versions of the Docker image lauzanella/clef-ehealth2027-crf:v1.
+torch==2.13.0
+transformers==5.19.0
+huggingface_hub==1.33.0

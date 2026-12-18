@@ -1,0 +1,100 @@
+{
+  "Evaluation": "CLEF_eHealth_2027_Task1_De-identification",
+  "Description": "De-identification of clinical documents",
+  "Language": "fr",
+  "Systems": {
+    "MyModel": {
+      "Name": "MyModel",
+      "Description": "CamemBERT NER baseline",
+      "Predictions": [
+        {
+          "Description": "Prediction run 1",
+          "Content": {
+            "CARDIOLOGIE-00074_CRH": [
+              {
+                "pii_type_category": "FIRST_NAME",
+                "pii_type_detail": "",
+                "begin": 78,
+                "end": 83,
+                "text": "Denis"
+              },
+              {
+                "pii_type_category": "LAST_NAME",
+                "pii_type_detail": "",
+                "begin": 84,
+                "end": 91,
+                "text": "Dechaux"
+              },
+              {
+                "pii_type_category": "PATIENT_SOCIAL_IDENTITY",
+                "pii_type_detail": "",
+                "begin": 991,
+                "end": 1001,
+                "text": "à domicile"
+              },
+              {
+                "pii_type_category": "FAMILY_STATUS",
+                "pii_type_detail": "",
+                "begin": 1011,
+                "end": 1017,
+                "text": "épouse"
+              },
+              {
+                "pii_type_category": "LAST_NAME",
+                "pii_type_detail": "",
+                "begin": 1699,
+                "end": 1704,
+                "text": "NASAB"
+              }
+            ],
+            "CHIR-CARDIO-VASC-00012_CRC": [
+              {
+                "pii_type_category": "IDENTIFYING_DATE",
+                "pii_type_detail": "",
+                "begin": 56,
+                "end": 66,
+                "text": "15/07/2025"
+              },
+              {
+                "pii_type_category": "FIRST_NAME",
+                "pii_type_detail": "",
+                "begin": 109,
+                "end": 114,
+                "text": "Badre"
+              },
+              {
+                "pii_type_category": "LAST_NAME",
+                "pii_type_detail": "",
+                "begin": 115,
+                "end": 120,
+                "text": "Hamez"
+              },
+              {
+                "pii_type_category": "PATIENT_SOCIAL_IDENTITY",
+                "pii_type_detail": "",
+                "begin": 215,
+                "end": 244,
+                "text": "ancien aide soignant en EHPAD"
+              },
+              {
+                "pii_type_category": "IDENTIFYING_DATE",
+                "pii_type_detail": "",
+                "begin": 355,
+                "end": 359,
+                "text": "2023"
+              },
+              {
+                "pii_type_category": "IDENTIFYING_DATE",
+                "pii_type_detail": "",
+                "begin": 1161,
+                "end": 1173,
+                "text": "25 août 2025"
+              }
+            ]
+          },
+          "runtime": 33.46
+        }
+      ]
+    }
+  }
+}

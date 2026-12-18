@@ -1,0 +1,46 @@
+{
+  "Evaluation": "CLEF_eHealth_2027_Task2_CRF_filling",
+  "Description": "Case report form filling from clinical documents",
+  "Language": "fr",
+  "Systems": {
+    "MyModel": {
+      "Name": "MyModel",
+      "Description": "Example",
+      "Predictions": [
+        {
+          "Description": "Prediction run 1 (seed=13)",
+          "Content": {
+            "CANCERO-ADULTE-00655_CRC": {
+              "crf_item": [
+                {
+                  "item": "response to treatment",
+                  "value": "ReponsePartielle",
+                  "supporting_text": ""
+                }
+              ]
+            },
+            "CANCERO-ADULTE-00671_CRC": {
+              "crf_item": [
+                {
+                  "item": "response to treatment",
+                  "value": "MaladieStable",
+                  "supporting_text": "Fonction rénale stable avec une créatinémie à 90µmol/L."
+                }
+              ]
+            },
+            "CANCERO-ADULTE-00689_CRC": {
+              "crf_item": [
+                {
+                  "item": "response to treatment",
+                  "value": "ReponsePartielle",
+                  "supporting_text": ""
+                }
+              ]
+            }
+          },
+          "runtime": 0.04156149600748904
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,256 @@
+---
+# This file contains the main settings of the competition
+# Learn more here: https://github.com/codalab/codabench/wiki/Yaml-Structure
+title: 'CLEF eHealth 2027 - Task 2: CRF filling'
+version: 2  # this means that it is a Codabench bundle
+description: 'Case report form (CRF) filling from clinical documents in French, Italian, English and German'
+image: logo.png
+registration_auto_approve: False  # do require approval from organizers to join
+docker_image: lauzanella/clef-ehealth2027-crf:v1  # the Docker image in which submissions are run
+enable_detailed_results: True
+
+# Documentation web pages
+terms: pages/terms.md
+pages:
+  - title: Overview
+    file: pages/overview.md
+  - title: Data
+    file: pages/data.md
+  - title: Evaluation
+    file: pages/evaluation.md
+  - title: Submission Format
+    file: pages/input.md
+
+# Definition of the tasks: one per language and phase. The programs are the same, only the data change.
+tasks:
+  - index: 0
+    name: CRF filling - French (dev)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from French clinical documents (PARHAF), development set.'
+    is_public: false
+    input_data: test_phase/fr/input_data          # Documents given to the submitted code (X)
+    reference_data: test_phase/fr/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 1
+    name: CRF filling - Italian (dev)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from Italian clinical documents (eCREAM), development set.'
+    is_public: false
+    input_data: test_phase/it/input_data          # Documents given to the submitted code (X)
+    reference_data: test_phase/it/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 2
+    name: CRF filling - English (dev)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from English clinical documents (eCREAM), development set.'
+    is_public: false
+    input_data: test_phase/en/input_data          # Documents given to the submitted code (X)
+    reference_data: test_phase/en/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 3
+    name: CRF filling - German (dev)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from German clinical documents (GraSCCo / GeMTeX), development set.'
+    is_public: false
+    input_data: test_phase/de/input_data          # Documents given to the submitted code (X)
+    reference_data: test_phase/de/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 4
+    name: CRF filling - French (test)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from French clinical documents (PARHAF), test set.'
+    is_public: false
+    input_data: final_phase/fr/input_data          # Documents given to the submitted code (X)
+    reference_data: final_phase/fr/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 5
+    name: CRF filling - Italian (test)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from Italian clinical documents (eCREAM), test set.'
+    is_public: false
+    input_data: final_phase/it/input_data          # Documents given to the submitted code (X)
+    reference_data: final_phase/it/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 6
+    name: CRF filling - English (test)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from English clinical documents (eCREAM), test set.'
+    is_public: false
+    input_data: final_phase/en/input_data          # Documents given to the submitted code (X)
+    reference_data: final_phase/en/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+  - index: 7
+    name: CRF filling - German (test)
+    description: 'CLEF eHealth 2027, Task 2: CRF filling from German clinical documents (GraSCCo / GeMTeX), test set.'
+    is_public: false
+    input_data: final_phase/de/input_data          # Documents given to the submitted code (X)
+    reference_data: final_phase/de/reference_data  # Reference annotations (y)
+    scoring_program: scoring_program
+    ingestion_program: ingestion_program
+
+# Two phases, each with one sub-phase (and one leaderboard) per language:
+#   - Test phase: the development sets, to try the systems
+#   - Final phase: the test sets, for the official ranking
+#
+# /!\ TO DO after uploading the bundle. Codabench refuses phases that overlap in this file, so
+# the dates below are placeholders, one week after the other. In the competition editor, for each
+# phase: tick "Parallel phase", then set the real start and end dates: the same for the four
+# languages of the test phase, and the same for the four languages of the final phase.
+phases:
+  - index: 0
+    name: Test phase - French
+    description: 'Test phase, French (PARHAF): evaluation on the development set, to try your system.'
+    start: 1-1-2027  # Month/Day/Year
+    end: 1-7-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 0
+    starting_kit: starting_kit_FR
+  - index: 1
+    name: Test phase - Italian
+    description: 'Test phase, Italian (eCREAM): evaluation on the development set, to try your system.'
+    start: 1-8-2027  # Month/Day/Year
+    end: 1-14-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 1
+    # starting_kit: starting_kit_IT  # TO DO: add the folder, then uncomment
+  - index: 2
+    name: Test phase - English
+    description: 'Test phase, English (eCREAM): evaluation on the development set, to try your system.'
+    start: 1-15-2027  # Month/Day/Year
+    end: 1-21-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 2
+    # starting_kit: starting_kit_EN  # TO DO: add the folder, then uncomment
+  - index: 3
+    name: Test phase - German
+    description: 'Test phase, German (GraSCCo / GeMTeX): evaluation on the development set, to try your system.'
+    start: 1-22-2027  # Month/Day/Year
+    end: 1-28-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 3
+    # starting_kit: starting_kit_DE  # TO DO: add the folder, then uncomment
+  - index: 4
+    name: Final phase - French
+    description: 'Final phase, French (PARHAF): evaluation on the test set, for the official ranking.'
+    start: 1-29-2027  # Month/Day/Year
+    end: 2-4-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 4
+    starting_kit: starting_kit_FR
+  - index: 5
+    name: Final phase - Italian
+    description: 'Final phase, Italian (eCREAM): evaluation on the test set, for the official ranking.'
+    start: 2-5-2027  # Month/Day/Year
+    end: 2-11-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 5
+    # starting_kit: starting_kit_IT  # TO DO: add the folder, then uncomment
+  - index: 6
+    name: Final phase - English
+    description: 'Final phase, English (eCREAM): evaluation on the test set, for the official ranking.'
+    start: 2-12-2027  # Month/Day/Year
+    end: 2-18-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 6
+    # starting_kit: starting_kit_EN  # TO DO: add the folder, then uncomment
+  - index: 7
+    name: Final phase - German
+    description: 'Final phase, German (GraSCCo / GeMTeX): evaluation on the test set, for the official ranking.'
+    start: 2-19-2027  # Month/Day/Year
+    end: 2-25-2027
+    max_submissions_per_day: 10000
+    max_submissions: 10000
+    execution_time_limit: 50000000
+    tasks:
+      - 7
+    # starting_kit: starting_kit_DE  # TO DO: add the folder, then uncomment
+
+# Fact sheets to add more information in the leaderboard
+fact_sheet: {
+  "system_name": {
+    "key": "system_name",
+    "type": "text",
+    "title": "System name",
+    "selection": "",
+    "is_required": "true",
+    "is_on_leaderboard": "true"
+  }
+}
+
+# Leaderboard: the same columns for every language, named as in the report. The columns from
+# "Joint Token F1" to "Exact Match" evaluate the justification: they are filled in French only,
+# when the system gives one.
+leaderboards:
+  - index: 0
+    title: Results
+    key: Results
+    submission_rule: "Add_And_Delete_Multiple"
+    columns:
+      - title: Micro-F1 (classification)
+        key: micro_f1
+        index: 0
+        sorting: desc
+        precision: 4
+      - title: Micro-Precision (classification)
+        key: micro_precision
+        index: 1
+        precision: 4
+      - title: Micro-Recall (classification)
+        key: micro_recall
+        index: 2
+        precision: 4
+      - title: Accuracy (classification)
+        key: accuracy
+        index: 3
+        precision: 4
+      - title: Joint Token F1 (class + span)
+        key: joint_token_f1
+        index: 4
+        precision: 4
+      - title: Token F1 (span detection)
+        key: token_f1
+        index: 5
+        precision: 4
+      - title: Token IoU (span detection)
+        key: token_iou
+        index: 6
+        precision: 4
+      - title: Accuracy (span detection)
+        key: span_accuracy
+        index: 7
+        precision: 4
+      - title: Exact Match (span detection)
+        key: exact_match
+        index: 8
+        precision: 4
+      - title: Inference Runtime (s)
+        key: runtime
+        index: 9
+        precision: 4
+      - title: Num of docs
+        key: num_docs
+        index: 10
+      - title: Num of runs
+        key: num_runs
+        index: 11

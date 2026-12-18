@@ -1,0 +1,11 @@
+# Versions of the Docker image lauzanella/clef-ehealth2027-deid:v1.
+jsonschema==4.25.1
+matplotlib==3.10.7
+seaborn==0.13.2
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.7.2
+torch==2.10.0
+transformers==5.10.0
+huggingface_hub==1.18.0
+datasets==4.6.1
