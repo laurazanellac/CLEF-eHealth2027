@@ -141,9 +141,10 @@ EVALUATION_DESCRIPTION = "Case report form filling from clinical documents"
 LANGUAGE_FILE = "language.txt"
 LANGUAGES = ("fr", "it", "en", "de")
 
-# The documents of these languages are public, so participants can run their system themselves
-# and submit its predictions instead of model.py. Elsewhere, only model.py is accepted.
-PREDICTION_FILE_LANGUAGES = ("it", "en")
+# The documents of these languages, test set included, are public. So participants can run their
+# system themselves and submit its predictions instead of model.py, and the log is shown in the
+# final phase too. Elsewhere, only model.py is accepted and the final-phase log is hidden.
+PUBLIC_LANGUAGES = ("it", "en")
 PREDICTION_FILES = ("predictions.json", "predictions.jsonl")
 
 
@@ -185,13 +186,21 @@ PHASE_FILE = "phase.txt"  # beside the data: "test_phase" or "final_phase"
 
 
 def logs_hidden(data_dir):
-    """True in the final phase: the log then only says whether the program succeeded, so that
-    the test documents can't be read in it. Without the file, the log is complete."""
+    """True in the final phase, except in PUBLIC_LANGUAGES: the log then only says whether the
+    program succeeded, so that the test documents can't be read in it. Without phase.txt, the
+    log is complete; without language.txt, the final-phase log is hidden."""
     phase_file = os.path.join(data_dir, PHASE_FILE)
     if not os.path.isfile(phase_file):
         return False
     with open(phase_file, "r", encoding="utf-8") as f:
-        return f.read().strip() == "final_phase"
+        if f.read().strip() != "final_phase":
+            return False
+    language_file = os.path.join(data_dir, LANGUAGE_FILE)
+    if os.path.isfile(language_file):
+        with open(language_file, "r", encoding="utf-8") as f:
+            if f.read().strip().lower() in PUBLIC_LANGUAGES:
+                return False
+    return True
 
 
 def run_without_log(function):
@@ -456,11 +465,11 @@ def main():
     submitted = sorted(
         f for f in os.listdir(submission_dir) if os.path.isfile(os.path.join(submission_dir, f))
     )
-    accepted = ["model.py"] + (list(PREDICTION_FILES) if language in PREDICTION_FILE_LANGUAGES else [])
+    accepted = ["model.py"] + (list(PREDICTION_FILES) if language in PUBLIC_LANGUAGES else [])
     if len(submitted) != 1 or submitted[0] not in accepted:
         print(f"   ERROR: the submission must contain a single file, {' or '.join(accepted)}. Found: {submitted}")
-        if set(submitted) & set(PREDICTION_FILES) and language not in PREDICTION_FILE_LANGUAGES:
-            print(f"   A predictions file is accepted in {', '.join(PREDICTION_FILE_LANGUAGES)} only: submit model.py.")
+        if set(submitted) & set(PREDICTION_FILES) and language not in PUBLIC_LANGUAGES:
+            print(f"   A predictions file is accepted in {', '.join(PUBLIC_LANGUAGES)} only: submit model.py.")
         sys.exit(1)
     submitted_file = submitted[0]
     print(f"   Submitted file: {submitted_file}")

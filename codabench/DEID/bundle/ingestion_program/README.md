@@ -1,6 +1,6 @@
 # Ingestion program
 
-Checks the participant's `model.py`, runs it on the documents of the phase, and writes the `predictions.json` read by the scoring program. In the languages of `PREDICTION_FILE_LANGUAGES` (Italian and English, whose documents are public), the participant can submit a predictions file instead, which goes through the same checks.
+Checks the participant's `model.py`, runs it on the documents of the phase, and writes the `predictions.json` read by the scoring program. In the languages of `PUBLIC_LANGUAGES` (Italian and English, whose documents are public), the participant can submit a predictions file instead, which goes through the same checks, and the log is shown in the final phase too.
 
 - `ingestion.py`: main program
 - `document_parser.py`: checks the returned documents and extracts their spans

@@ -43,15 +43,27 @@ def read_language():
 
 PHASE_FILE = "phase.txt"  # beside the data: "test_phase" or "final_phase"
 
+# Languages whose test documents are public: their log is shown in the final phase too. The same
+# list as PUBLIC_LANGUAGES in the ingestion program.
+PUBLIC_LANGUAGES = ("it", "en")
+
 
 def logs_hidden(data_dir):
-    """True in the final phase: the log then only says whether the program succeeded, so that
-    the test documents can't be read in it. Without the file, the log is complete."""
+    """True in the final phase, except in PUBLIC_LANGUAGES: the log then only says whether the
+    program succeeded, so that the test documents can't be read in it. Without phase.txt, the
+    log is complete; without language.txt, the final-phase log is hidden."""
     phase_file = os.path.join(data_dir, PHASE_FILE)
     if not os.path.isfile(phase_file):
         return False
     with open(phase_file, "r", encoding="utf-8") as f:
-        return f.read().strip() == "final_phase"
+        if f.read().strip() != "final_phase":
+            return False
+    language_file = os.path.join(data_dir, LANGUAGE_FILE)
+    if os.path.isfile(language_file):
+        with open(language_file, "r", encoding="utf-8") as f:
+            if f.read().strip().lower() in PUBLIC_LANGUAGES:
+                return False
+    return True
 
 
 def run_without_log(function):

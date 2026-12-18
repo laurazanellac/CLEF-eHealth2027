@@ -1,6 +1,6 @@
 # Codabench bundle - CLEF eHealth 2027, Task 1: De-identification
 
-Bundle of the [CLEF eHealth 2027](https://clef-ehealth2027.lisn.upsaclay.fr) Task 1 competition. It covers the four languages of the task, in two phases, a test phase on the development sets and a final phase on the test sets, with one leaderboard per language in each. Participants submit code (`model.py`).
+Bundle of the [CLEF eHealth 2027](https://clef-ehealth2027.lisn.upsaclay.fr) Task 1 competition. It covers the four languages of the task, in two phases, a test phase on the development sets and a final phase on the test sets, with one leaderboard per language in each. Participants submit code (`model.py`), or in Italian and English, whose documents are public, a predictions file instead.
 
 It is adapted from the PARTAGES CU1 bundle. The evaluation is the same; the format of the data, the label sets and the documentation are the ones of CLEF eHealth.
 
@@ -56,7 +56,7 @@ The programs are the same for every language. Only the data change.
 
 Scoring stops if the predictions and the references are not in the same language.
 
-`phase.txt` contains the phase (`test_phase` or `final_phase`). In the final phase, the logs of the ingestion and scoring programs only say whether they succeeded: the participants' code can read the test documents, and could otherwise print them. Without this file, the logs are complete. The detailed results are shown in both phases.
+`phase.txt` contains the phase (`test_phase` or `final_phase`). In the final phase, the logs of the ingestion and scoring programs only say whether they succeeded: the participants' code can read the test documents, and could otherwise print them. Italian and English are the exception (`PUBLIC_LANGUAGES` in `ingestion.py` and `scoring.py`): their test documents are public, so their logs are complete in both phases. Without this file, the logs are complete. The detailed results are shown in both phases.
 
 ## Build and test
 
