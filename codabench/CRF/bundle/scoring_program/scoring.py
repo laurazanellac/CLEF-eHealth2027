@@ -413,6 +413,9 @@ JUSTIFICATION_CARDS = [
     "Accuracy (span detection)", "Exact Match (span detection)",
 ]
 
+# Shown for the runtime of a predictions file, which is not run on the platform
+NOT_MEASURED = "&mdash;"
+
 # Scores written for the leaderboard, when the run has them
 SCORE_KEYS = list(CLASSIFICATION_COLUMNS.values())
 JUSTIFICATION_SCORE_KEYS = [
@@ -525,7 +528,8 @@ def main():
     for run_idx in range(num_runs):
         print(f"  Computing metrics for run {run_idx + 1}/{num_runs}...")
         run_metrics = evaluator.compute_metrics(system_name, run_idx)
-        run_metrics["runtime"] = system_data["Predictions"][run_idx].get("runtime", 0.0)
+        # None for a predictions file: not run on the platform, so not measured
+        run_metrics["runtime"] = system_data["Predictions"][run_idx].get("runtime")
         all_metrics.append(run_metrics)
 
     # The headline metrics (leaderboard score and Main Metrics box) come from
@@ -541,10 +545,12 @@ def main():
         if metrics["bert_score_f1"] is not None:
             scores["bert_score_f1"] = metrics["bert_score_f1"]
     scores.update({
-        "runtime": metrics["runtime"],
         "num_docs": evaluator.num_documents,
         "num_runs": num_runs,
     })
+    # Left out when not measured: the leaderboard then shows the column blank
+    if metrics["runtime"] is not None:
+        scores["runtime"] = metrics["runtime"]
 
     # Section 1: Main Metrics, ranking score first, as on the leaderboard
     metrics_dict = {title: scores[key] for title, key in CLASSIFICATION_COLUMNS.items()}
@@ -554,7 +560,7 @@ def main():
         metrics_dict.update({
             title: scores.get(JUSTIFICATION_COLUMNS[title], "&mdash;") for title in JUSTIFICATION_CARDS
         })
-    metrics_dict["Inference Runtime (s)"] = scores["runtime"]
+    metrics_dict["Inference Runtime (s)"] = scores.get("runtime", NOT_MEASURED)
 
     html_content += html_builder.create_section(
         "Main Metrics" + (" (Run 1)" if num_runs > 1 else ""),
@@ -587,7 +593,10 @@ def main():
             columns["BERTScore F1 (span detection)"] = "bert_score_f1"
     columns["Inference Runtime (s)"] = "runtime"
     summary_df = pd.DataFrame([
-        {"Run": run_idx, **{title: m.get(key) for title, key in columns.items()}}
+        {"Run": run_idx, **{
+            title: NOT_MEASURED if key == "runtime" and m.get(key) is None else m.get(key)
+            for title, key in columns.items()
+        }}
         for run_idx, m in enumerate(all_metrics, 1)
     ])
     if num_runs > 1:

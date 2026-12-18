@@ -211,6 +211,8 @@ SUMMARY_COLUMNS = {
 }
 DETAIL_DETECTED = "Detailed Type Accuracy (detected)"
 DETAIL_TOTAL = "Detailed Type Accuracy (all gold)"
+# Shown for the runtime of a predictions file, which is not run on the platform
+NOT_MEASURED = "&mdash;"
 
 
 def averages_caption(name, unit):
@@ -300,7 +302,8 @@ def main():
     for run_idx in range(num_runs):
         print(f"  Computing metrics for run {run_idx + 1}/{num_runs}...")
         run_metrics = evaluator.compute_metrics(system_name, run_idx)
-        run_metrics["runtime"] = system_data["Predictions"][run_idx]["runtime"]
+        # None for a predictions file: not run on the platform, so not measured
+        run_metrics["runtime"] = system_data["Predictions"][run_idx].get("runtime")
         all_metrics.append(run_metrics)
 
     # The headline metrics (leaderboard score and Main Metrics box) come from
@@ -320,10 +323,12 @@ def main():
         "recall_token": metrics_entities["token_recall"],
         "accuracy_token": metrics_entities["accuracy"],
         "accuracy_document": metrics_entities["doc_accuracy"],
-        "runtime": all_metrics_run1["runtime"],
         "num_docs": evaluator.num_documents,
         "num_runs": num_runs,
     }
+    # Left out when not measured: the leaderboard then shows the column blank
+    if all_metrics_run1["runtime"] is not None:
+        scores["runtime"] = all_metrics_run1["runtime"]
 
     # Add role scores if available
     if metrics_roles["has_predictions"]:
@@ -352,7 +357,7 @@ def main():
             if metrics_roles["has_predictions"] and metrics_roles["matched"] > 0
             else ""
         )
-    metrics_dict["Inference Runtime (s)"] = scores["runtime"]
+    metrics_dict["Inference Runtime (s)"] = scores.get("runtime", NOT_MEASURED)
 
     html_content += html_builder.create_section(
         "Main Metrics" + (" (Run 1)" if num_runs > 1 else ""),
@@ -542,7 +547,7 @@ def main():
                 else ""
             )
             row[DETAIL_TOTAL] = run_roles["accuracy_role_total"] if run_roles["has_predictions"] else ""
-        row["Inference Runtime (s)"] = m["runtime"]
+        row["Inference Runtime (s)"] = NOT_MEASURED if m["runtime"] is None else m["runtime"]
         summary_rows.append(row)
     summary_df = pd.DataFrame(summary_rows)
     if num_runs > 1:

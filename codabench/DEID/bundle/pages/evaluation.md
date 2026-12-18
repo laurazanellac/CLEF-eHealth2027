@@ -14,7 +14,7 @@ The ranking uses the **entity-level micro-F1** of the first run. The leaderboard
 | Token Accuracy | Proportion of tokens with the right BIO tag, `O` included |
 | Document Accuracy | Proportion of documents without any error |
 | Detailed Type Accuracy (all gold) | Accuracy of the detailed types (French and German only), empty if your system doesn't predict them |
-| Inference Runtime (s) | Duration of the first run, in seconds |
+| Inference Runtime (s) | Duration of the first run, in seconds. Empty for a predictions file, which does not run on the platform |
 
 Precision, recall and F1 are **micro-averaged**: the counts of all categories and documents are pooled.
 

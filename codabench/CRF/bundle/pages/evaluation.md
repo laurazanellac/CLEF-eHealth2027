@@ -12,7 +12,7 @@ The ranking uses the **micro-F1** of the first run. The metrics are the same in 
 | Micro-Precision, Micro-Recall (classification) | Precision and recall, with the same pooled counts |
 | Accuracy (classification) | Proportion of right values among the items counted |
 | Joint Token F1, Token F1, Token IoU, Accuracy, Exact Match (span detection) | Justification, optional. French only, empty if your system gives none |
-| Inference Runtime (s) | Duration of the first run, in seconds |
+| Inference Runtime (s) | Duration of the first run, in seconds. Empty for a predictions file, which does not run on the platform |
 
 ## Italian, English and German
 

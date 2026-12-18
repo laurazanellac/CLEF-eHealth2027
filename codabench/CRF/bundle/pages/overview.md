@@ -36,6 +36,8 @@ The **"Data"** page lists the items and their values.
 2. The platform runs it on the documents of the phase you chose. The environment variable `CLEF_LANGUAGE` tells your code which language it is, so you can submit the same `model.py` everywhere.
 3. The predictions are scored. You get a detailed report and a line on the leaderboard of that language.
 
+In **Italian and English**, the documents are public: you can also run your system yourself and submit its predictions, in a single file named `predictions.json`, instead of `model.py`.
+
 Your code returns its predictions in the **format of the datasets**. For example, in French:
 
 ```json

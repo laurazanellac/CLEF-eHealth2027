@@ -2,13 +2,16 @@
 
 ## What to submit
 
-A zip that contains a single file, named `model.py`:
+A zip that contains a single file:
+
+- **In every language**, your code, named `model.py`. The platform runs it on the documents of the phase.
+- **In Italian and English**, your predictions instead, named `predictions.json`. These documents are public, so you can run your system on your own machine and submit its output (see **"Submitting predictions (Italian and English)"** below).
 
 ```bash
-zip submission.zip model.py
+zip submission.zip model.py          # or, in Italian and English: zip submission.zip predictions.json
 ```
 
-Choose the phase (test or final) and the language you want to be evaluated on, then upload the zip. To be evaluated on several languages, submit once for each language. It can be the same zip.
+Choose the phase (test or final) and the language you want to be evaluated on, then upload the zip. To be evaluated on several languages, submit once for each language. A `model.py` can be the same zip everywhere.
 
 ## Interface of `model.py`
 
@@ -78,12 +81,44 @@ A dict with one entry per document name. Each value has the **format of the data
 | `pii_type_detail` | no | Detailed type. It never affects the ranking |
 | `text` (in a span) | no | The mention. The platform reads it from the offsets |
 
+## Submitting predictions (Italian and English)
+
+In the Italian and English phases, you can submit a file with the predictions of your system instead of `model.py`. It holds one document per document of the phase, in the **format of the datasets**, as `predict()` returns them above. Zip it alone:
+
+```bash
+zip submission.zip predictions.json
+```
+
+The file can contain:
+
+- a list of documents, each with its `id`: the rows of the dataset split, with the spans found by your system;
+- a dict of document `id` to document, as `predict()` returns;
+- the same documents in JSON Lines, one per line, in a file named `predictions.jsonl` (what `Dataset.to_json()` writes).
+
+The `text` of a document can be left out. If you keep it, it must be unchanged.
+
+Predict the split of the phase: `dev` in the test phase, `test` in the final phase. Every document of the split must be in the file, and no other. For example, for the test phase in English:
+
+```python
+import json
+from datasets import load_dataset
+
+documents = load_dataset("CLEF-eHealth/eCREAM-de_identification-EN", split="dev").to_list()
+for document in documents:
+    document["spans"] = my_system(document["text"])  # [{"pii_type_category": ..., "begin": ..., "end": ...}, ...]
+
+with open("predictions.json", "w", encoding="utf-8") as f:
+    json.dump(documents, f, ensure_ascii=False)
+```
+
+A file is a single run. Its runtime is not measured, so the "Inference Runtime" column stays blank.
+
 ## Checks
 
 The submission fails, with a message in the log, if:
 
-- the zip contains another file than `model.py`, or your code writes files beside it;
-- `predict()` doesn't return exactly the document names it received;
+- the zip contains more than one file, or another file than `model.py` (or, in Italian and English, `predictions.json` or `predictions.jsonl`), or your code writes files beside it;
+- `predict()`, or your predictions file, doesn't give exactly the documents of the phase;
 - the `text` of a document differs from the input text;
 - an offset is not an integer, or falls outside the text, or `end` is not greater than `begin`;
 - a category has a BIO prefix (`B-DATE` instead of `DATE`);

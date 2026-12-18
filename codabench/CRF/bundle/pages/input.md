@@ -2,13 +2,16 @@
 
 ## What to submit
 
-A zip that contains a single file, named `model.py`:
+A zip that contains a single file:
+
+- **In every language**, your code, named `model.py`. The platform runs it on the documents of the phase.
+- **In Italian and English**, your predictions instead, named `predictions.json`. These documents are public, so you can run your system on your own machine and submit its output (see **"Submitting predictions (Italian and English)"** below).
 
 ```bash
-zip submission.zip model.py
+zip submission.zip model.py          # or, in Italian and English: zip submission.zip predictions.json
 ```
 
-Choose the phase (test or final) and the language you want to be evaluated on, then upload the zip. To be evaluated on several languages, submit once for each language. It can be the same zip.
+Choose the phase (test or final) and the language you want to be evaluated on, then upload the zip. To be evaluated on several languages, submit once for each language. A `model.py` can be the same zip everywhere.
 
 ## Interface of `model.py`
 
@@ -106,12 +109,44 @@ In English:
 
 An item that is missing is scored as having no information. In French, when several passages support the class, repeat the item: one entry per passage, with the same value.
 
+## Submitting predictions (Italian and English)
+
+In the Italian and English phases, you can submit a file with the predictions of your system instead of `model.py`. It holds one document per document of the phase, in the **format of the datasets**, as `predict()` returns them above. Zip it alone:
+
+```bash
+zip submission.zip predictions.json
+```
+
+The file can contain:
+
+- a list of documents, each with its `id`: the rows of the dataset split, with the CRF filled by your system;
+- a dict of document `id` to document, as `predict()` returns;
+- the same documents in JSON Lines, one per line, in a file named `predictions.jsonl` (what `Dataset.to_json()` writes).
+
+The `text` of a document can be left out. If you keep it, it must be unchanged.
+
+Predict the split of the phase: `dev` in the test phase, `test` in the final phase. Every document of the split must be in the file, and no other. For example, for the test phase in English:
+
+```python
+import json
+from datasets import load_dataset
+
+documents = load_dataset("CLEF-eHealth/eCREAM-CRF_filling-EN", split="dev").to_list()
+for document in documents:
+    document["crf"] = my_system(document["text"])  # {group: [{"item": ..., "value": ...}, ...]}
+
+with open("predictions.json", "w", encoding="utf-8") as f:
+    json.dump(documents, f, ensure_ascii=False)
+```
+
+A file is a single run. Its runtime is not measured, so the "Inference Runtime" column stays blank.
+
 ## Checks
 
 The submission fails, with a message in the log, if:
 
-- the zip contains another file than `model.py`, or your code writes files beside it;
-- `predict()` doesn't return exactly the document names it received;
+- the zip contains more than one file, or another file than `model.py` (or, in Italian and English, `predictions.json` or `predictions.jsonl`), or your code writes files beside it;
+- `predict()`, or your predictions file, doesn't give exactly the documents of the phase;
 - the `text` of a document differs from the input text;
 - `crf` is not a dict of lists, or an entry has no `item`;
 - a `value` is not a string or a number, or a `supporting_text` is not a string.

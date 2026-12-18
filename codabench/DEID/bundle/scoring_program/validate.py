@@ -50,8 +50,8 @@ def load_schema():
                                             "description": "Run description",
                                         },
                                         "runtime": {
-                                            "type": "number",
-                                            "description": "Wall-clock time in seconds for this run, measured by the ingestion program",
+                                            "type": ["number", "null"],
+                                            "description": "Wall-clock time in seconds for this run, measured by the ingestion program. Null for a predictions file, not run on the platform",
                                         },
                                         "Content": {
                                             "type": "object",

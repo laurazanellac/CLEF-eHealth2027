@@ -1,19 +1,22 @@
 # Ingestion program
 
-Checks the participant's `model.py`, runs it on the documents of the phase, and writes the `predictions.json` read by the scoring program.
+Checks the participant's `model.py`, runs it on the documents of the phase, and writes the `predictions.json` read by the scoring program. In the languages of `PREDICTION_FILE_LANGUAGES` (Italian and English, whose documents are public), the participant can submit a predictions file instead, which goes through the same checks.
 
 - `ingestion.py`: main program
 - `document_parser.py`: checks the returned documents and extracts their spans
 
 ## Steps
 
-1. **Check the submission**: only `model.py` is allowed.
-2. **Read the language** in `language.txt`, beside the input documents, and set `CLEF_LANGUAGE` before `model.py` is imported. The organizers put this file with the data of each phase, so the language always follows the phase.
-3. **Get the model**: if `MODEL_NAME_OR_PATH` is a git URL, clone it at `MODEL_GIT_REF`.
-4. **Read the documents**: every `.txt` of the input data except `language.txt` and `phase.txt`. The document name is the file name without extension.
-5. **Run**: create `Model()` once, then for each seed of `Model.SEEDS` (`MAX_RUNS` at most) call `set_seed(seed)` and `predict(document_names, texts)`, and measure the duration.
-6. **Check the returned documents**: exactly the requested names, unchanged text, valid offsets.
-7. **Write the output**: `predictions.json` with all runs, and a copy of the documents of each run in `json_predictions/run_<i>/`.
+1. **Read the language** in `language.txt`, beside the input documents, and set `CLEF_LANGUAGE` before `model.py` is imported. The organizers put this file with the data of each phase, so the language always follows the phase.
+2. **Check the submission**: a single file, `model.py`, or in Italian and English `predictions.json` or `predictions.jsonl`.
+3. **Read the documents**: every `.txt` of the input data except `language.txt` and `phase.txt`. The document name is the file name without extension.
+4. With `model.py`:
+   1. **Get the model**: if `MODEL_NAME_OR_PATH` is a git URL, clone it at `MODEL_GIT_REF`.
+   2. **Run**: create `Model()` once, then for each seed of `Model.SEEDS` (`MAX_RUNS` at most) call `set_seed(seed)` and `predict(document_names, texts)`, and measure the duration.
+
+   With a predictions file: **read it** as a dict of document name to document, a list of documents with their `id`, or JSON Lines. A missing `text` is taken from the input. It is a single run, with a `runtime` of `null`: the scoring program then leaves the runtime out of the scores.
+5. **Check the documents**: exactly the requested names, unchanged text, valid offsets.
+6. **Write the output**: `predictions.json` with all runs, and a copy of the documents of each run in `json_predictions/run_<i>/`.
 
 On any error the program stops with exit code 1 and a message, and no score is computed.
 

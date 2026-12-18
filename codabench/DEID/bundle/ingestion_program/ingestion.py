@@ -131,6 +131,11 @@ EVALUATION_DESCRIPTION = "De-identification of clinical documents"
 LANGUAGE_FILE = "language.txt"
 LANGUAGES = ("fr", "it", "en", "de")
 
+# The documents of these languages are public, so participants can run their system themselves
+# and submit its predictions instead of model.py. Elsewhere, only model.py is accepted.
+PREDICTION_FILE_LANGUAGES = ("it", "en")
+PREDICTION_FILES = ("predictions.json", "predictions.jsonl")
+
 
 def default_system_name():
     return f"DEID_{datetime.now().strftime('%Y%m%d_%H%M')}"
@@ -269,10 +274,7 @@ def run_one_prediction(model, document_names, texts, run_json_dir, submission_di
     run_json_dir is specific to this run and is kept afterwards (it is not
     scratch space): the submitted predictions are a real output.
     """
-    os.makedirs(run_json_dir)
-
     model.set_seed(seed)
-    text_by_name = dict(zip(document_names, texts))
 
     start_time = time.perf_counter()
     results = model.predict(document_names, texts)
@@ -284,8 +286,19 @@ def run_one_prediction(model, document_names, texts, run_json_dir, submission_di
         step_label="submission directory after run",
     )
 
+    return runtime, check_documents(results, document_names, texts, run_json_dir, source="predict()")
+
+
+def check_documents(results, document_names, texts, run_json_dir, source):
+    """Check the documents of one run, returned by predict() or read from a predictions file,
+    write each one to run_json_dir/<document_name>.json, and return their spans by name.
+
+    'source' names where the documents come from, for the error messages."""
+    os.makedirs(run_json_dir)
+    text_by_name = dict(zip(document_names, texts))
+
     if not isinstance(results, dict):
-        print(f"   ERROR: predict() must return a dict of document name to document, got {type(results)}")
+        print(f"   ERROR: {source} must give a dict of document name to document, got {type(results)}")
         sys.exit(1)
 
     expected_names = set(document_names)
@@ -294,7 +307,7 @@ def run_one_prediction(model, document_names, texts, run_json_dir, submission_di
     extra = returned_names - expected_names
     if missing or extra:
         print(
-            f"   ERROR: predict() must return exactly one document per input document "
+            f"   ERROR: {source} must give exactly one document per input document "
             f"(missing: {sorted(missing)}, extra: {sorted(extra)})"
         )
         sys.exit(1)
@@ -313,36 +326,67 @@ def run_one_prediction(model, document_names, texts, run_json_dir, submission_di
 
         content[document_name] = spans
 
-    return runtime, content
+    return content
 
 
-def main():
-    """The ingestion program."""
-    print_bar()
-    print("INGESTION PROGRAM")
-    print_bar()
+def load_predictions_file(path):
+    """Documents of a predictions file, by document name. The file holds, in JSON, either a
+    dict of document name to document (what predict() returns) or a list of documents with
+    their 'id', or the same documents in JSON Lines, one per line (what Dataset.to_json() writes).
 
-    # Check submitted files
-    print("\n1. Checking submitted files")
-    files = [
-        f
-        for f in os.listdir(submission_dir)
-        if os.path.isfile(os.path.join(submission_dir, f)) and f != "model.py"
-    ]
-    if files != []:
-        print(f"   ERROR: Additional submitted file(s) found: {files}")
+    Raises ValueError, with a message for the participant, when the file can't be read."""
+    with open(path, "r", encoding="utf-8") as f:
+        content = f.read()
+    try:
+        data = json.loads(content)
+    except json.JSONDecodeError:
+        try:
+            data = [json.loads(line) for line in content.splitlines() if line.strip()]
+        except json.JSONDecodeError as e:
+            raise ValueError(f"neither JSON nor JSON Lines ({e})") from None
+
+    if isinstance(data, dict):
+        return data
+    if not isinstance(data, list):
+        raise ValueError(f"expected a dict or a list of documents, got {type(data).__name__}")
+
+    documents = {}
+    for index, document in enumerate(data):
+        if not isinstance(document, dict) or document.get("id") is None:
+            raise ValueError(f"document {index}: in a list, every document needs its 'id'")
+        name = str(document["id"])
+        if name in documents:
+            raise ValueError(f"document '{name}' appears twice")
+        documents[name] = document
+    return documents
+
+
+def read_predictions_file(path, document_names, texts, json_root_dir):
+    """Read the predictions file submitted instead of model.py: a single run, with no runtime,
+    since the predictions were not made on the platform."""
+    file_name = os.path.basename(path)
+    try:
+        results = load_predictions_file(path)
+    except ValueError as e:
+        print(f"   ERROR: {file_name}: {e}")
         sys.exit(1)
-    print("   No additional file found")
 
-    # Run submission
-    print("\n2. Running submitted code")
+    # The text can be left out of a file: the document name is enough to find it
+    text_by_name = dict(zip(document_names, texts))
+    for document_name, document in results.items():
+        if isinstance(document, dict) and "text" not in document and document_name in text_by_name:
+            document["text"] = text_by_name[document_name]
 
-    # The phase decides the language: its input data says which one it is. The variable is
-    # set before model.py is imported, so the same code can serve every language.
-    language = read_language(input_dir)
-    os.environ["CLEF_LANGUAGE"] = language
-    print(f"   Language: {language} (CLEF_LANGUAGE={language})")
+    run_json_dir = os.path.join(json_root_dir, "run_1")
+    content = check_documents(results, document_names, texts, run_json_dir, source=file_name)
+    print(f"   {len(content)} documents read from {file_name}")
 
+    run = {"Description": f"Predictions file ({file_name})", "Content": content, "runtime": None}
+    return default_system_name(), f"Predictions submitted in {file_name}", [run]
+
+
+def run_model(document_names, texts, json_root_dir):
+    """Run the submitted model.py: one timed predict() call per seed."""
     from model import Model
 
     model_name_or_path = os.environ.get("MODEL_NAME_OR_PATH", "")
@@ -358,13 +402,6 @@ def main():
             sys.exit(1)
         os.environ["MODEL_NAME_OR_PATH"] = target_dir
 
-    output_file = os.path.join(output_dir, "predictions.json")
-    # One subdirectory per run, kept alongside predictions.json.
-    json_root_dir = os.path.join(output_dir, "json_predictions")
-    if os.path.exists(json_root_dir):
-        shutil.rmtree(json_root_dir)
-    os.makedirs(json_root_dir)
-
     model = Model()
 
     seeds = load_run_seeds(model)
@@ -372,9 +409,6 @@ def main():
 
     system_name = getattr(model, "SYSTEM_NAME", None) or default_system_name()
     system_description = getattr(model, "SYSTEM_DESCRIPTION", None) or f"Model: {model_name_or_path}"
-
-    document_names = input_document_names(input_dir)
-    texts = read_input_texts(input_dir, document_names)
 
     # Ingestion controls how many runs happen and counts how
     # long each one took: it calls predict() once per seed and times each
@@ -393,9 +427,58 @@ def main():
                 "runtime": runtime,
             }
         )
+    return system_name, system_description, runs
+
+
+def main():
+    """The ingestion program."""
+    print_bar()
+    print("INGESTION PROGRAM")
+    print_bar()
+
+    # The phase decides the language: its input data says which one it is. The variable is
+    # set before model.py is imported, so the same code can serve every language.
+    language = read_language(input_dir)
+    os.environ["CLEF_LANGUAGE"] = language
+
+    # Check submitted files: model.py, or a predictions file where the documents are public
+    print("\n1. Checking submitted files")
+    submitted = sorted(
+        f for f in os.listdir(submission_dir) if os.path.isfile(os.path.join(submission_dir, f))
+    )
+    accepted = ["model.py"] + (list(PREDICTION_FILES) if language in PREDICTION_FILE_LANGUAGES else [])
+    if len(submitted) != 1 or submitted[0] not in accepted:
+        print(f"   ERROR: the submission must contain a single file, {' or '.join(accepted)}. Found: {submitted}")
+        if set(submitted) & set(PREDICTION_FILES) and language not in PREDICTION_FILE_LANGUAGES:
+            print(f"   A predictions file is accepted in {', '.join(PREDICTION_FILE_LANGUAGES)} only: submit model.py.")
+        sys.exit(1)
+    submitted_file = submitted[0]
+    print(f"   Submitted file: {submitted_file}")
+
+    output_file = os.path.join(output_dir, "predictions.json")
+    # One subdirectory per run, kept alongside predictions.json.
+    json_root_dir = os.path.join(output_dir, "json_predictions")
+    if os.path.exists(json_root_dir):
+        shutil.rmtree(json_root_dir)
+    os.makedirs(json_root_dir)
+
+    document_names = input_document_names(input_dir)
+    texts = read_input_texts(input_dir, document_names)
+
+    if submitted_file == "model.py":
+        print("\n2. Running submitted code")
+        print(f"   Language: {language} (CLEF_LANGUAGE={language})")
+        system_name, system_description, runs = run_model(document_names, texts, json_root_dir)
+    else:
+        print("\n2. Reading submitted predictions")
+        print(f"   Language: {language}")
+        system_name, system_description, runs = read_predictions_file(
+            os.path.join(submission_dir, submitted_file), document_names, texts, json_root_dir
+        )
 
     # Build predictions.json once, combining every run with its
-    # ingestion-measured runtime. This is the file the scoring program reads.
+    # ingestion-measured runtime (None for a predictions file). This is the file the scoring
+    # program reads.
     final_predictions = {
         "Evaluation": EVALUATION_NAME,
         "Description": EVALUATION_DESCRIPTION,
